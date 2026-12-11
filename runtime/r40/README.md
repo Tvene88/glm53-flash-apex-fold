@@ -2,7 +2,7 @@
 
 This loader serves the R4.0 mixed-precision archive on a single CUDA device. The reference run used Windows 11, an RTX 5090 with 32 GB VRAM, a 16.25 GiB GPU expert pool, and 128 GiB system RAM. Its software stack was Python 3.14, PyTorch 2.11.0.dev20260124+cu128, CUDA 12.8, NumPy 2.4.1, SciPy 1.16.2, and Transformers 5.15.0. Install a CUDA-enabled PyTorch build that supports Blackwell and provides NVRTC, plus NumPy, SciPy, Transformers, and Jinja2. The runtime compiles its CUDA kernels at first startup.
 
-Use a local copy of the R4.0 checkpoint or download the `r40-889` Hugging Face revision when available. The snapshot contains `fold_manifest.json`, 42 pairs of layer headers and slabs, `merged_routers_bf16.pt`, `r34_vocab_keep.json`, and `GLM53-backbone-r34h/`. The slabs are ready for memory mapping. Use `SHA256SUMS` to verify the downloaded model files.
+Use a local copy of the R4.0 checkpoint or download it from Hugging Face ([`Tvene88/GLM-5.3-Flash-APEX-FOLD-R40-Uncensored`](https://huggingface.co/Tvene88/GLM-5.3-Flash-APEX-FOLD-R40-Uncensored), branch `main`; the `r40-889` branch holds the same files). The snapshot contains `fold_manifest.json`, 42 pairs of layer headers and slabs, `merged_routers_bf16.pt`, `r34_vocab_keep.json`, and `GLM53-backbone-r34h/`. The slabs are ready for memory mapping. Use `SHA256SUMS` to verify the downloaded model files.
 
 Run these commands from the GitHub checkout root.
 
