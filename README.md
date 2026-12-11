@@ -1,6 +1,12 @@
-# GLM-5.3-Flash APEX-FOLD R4.0
+# GLM-5.3-Flash Uncensored (Abliterated), APEX-FOLD R4.0
 
-**Downloads:** [R4.0 weights and model card](https://huggingface.co/Tvene88/GLM-5.3-Flash-APEX-FOLD-R40-Uncensored) ·
+> **Uncensored / abliterated.** This is a refusal-removed GLM-5.3-Flash: it is built from
+> [`dealignai/GLM-5.3-Flash-UNCENSORED-FP8`](https://huggingface.co/dealignai/GLM-5.3-Flash-UNCENSORED-FP8/tree/d5822b068da8ddb301665b48c58718e6e18a2c3a),
+> whose refusal behaviour was removed upstream, and it keeps that behaviour: the model answers without the stock
+> refusal guardrails of Z.ai's original. APEX-FOLD then compresses it to run on one 32 GB GPU. We did not re-measure
+> refusal rates ourselves. You are responsible for how you use its output.
+
+**Downloads:** [R4.0 uncensored weights and model card](https://huggingface.co/Tvene88/GLM-5.3-Flash-APEX-FOLD-R40-Uncensored) ·
 [R4.0 release notes](https://github.com/Tvene88/glm53-flash-apex-fold/releases/tag/r40-889) ·
 [R3.9 W16 weights](https://huggingface.co/Tvene88/GLM-5.3-Flash-APEX-FOLD-R40-Uncensored/tree/r39)
 
@@ -9,7 +15,7 @@
 > over PCIe, and run on the GPU straight from their compressed code.
 
 APEX-FOLD is a compression and execution method for running a mixture-of-experts model that is far larger than the
-GPU. This repository applies it to GLM-5.3-Flash (320B parameters, 42 routed MoE layers, 288 routed experts per
+GPU. This repository applies it to the uncensored (abliterated) GLM-5.3-Flash (320B parameters, 42 routed MoE layers, 288 routed experts per
 layer) and serves the result from one RTX 5090 with 32 GiB of VRAM and 128 GB of system RAM.
 
 ## Model versions
